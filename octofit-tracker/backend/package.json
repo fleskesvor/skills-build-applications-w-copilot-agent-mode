@@ -1,4 +1,5 @@
 {
+  "name": "Whatever #3",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
